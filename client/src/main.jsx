@@ -28,7 +28,7 @@ function Shell() {
   const links = [['/', 'Home'], ['/exercises', 'Exercises'], ['/nutrition', 'Nutrition'], ['/plan', 'AI Plan'], ['/gyms', 'Gyms'], ['/me', 'My Data']];
   if (user?.role === 'admin') links.push(['/admin', 'Admin']);
   return (<>
-    <header className="nav"><Link to="/" className="brand">IRON<b>PATH</b></Link>
+    <header className="nav"><Link to="/" className="brand">FIT<b>POWER</b></Link>
       <button className="burger" aria-label="Menu" onClick={() => setOpen(!open)}>☰</button>
       <nav className={open ? 'open' : ''} onClick={() => setOpen(false)}>
         {links.map(([to, t]) => <NavLink key={to} to={to} end={to === '/'}>{t}</NavLink>)}
@@ -48,7 +48,7 @@ function Shell() {
         <Route path="*" element={<p>Page not found.</p>} />
       </Routes>
     </main>
-    <footer>IronPath demo project</footer>
+    <footer>FitPower demo project</footer>
   </>);
 }
 function App() {

@@ -1,4 +1,4 @@
-# IronPath Gym (MERN)
+# FitPower (MERN gym app)
 
 React (Vite) + Node/Express + MongoDB. Pages: landing, exercises by muscle, nutrition, AI plan, nearest gyms (Google Maps), my data, admin, login/register.
 
@@ -24,3 +24,6 @@ Set `GOOGLE_MAPS_API_KEY` in `server/.env` (enable Maps JavaScript API). The key
 
 ## Data notes
 Exercises and foods are standard entries (food macros are approximate per 100 g). The gyms are SAMPLE entries with approximate Cairo coordinates, labelled "Sample Gym". Replace them with real gyms in the Admin page.
+
+## Images
+Photos on the landing page, feature cards and page banners are stock photos from Unsplash (Unsplash License, free to use) and are only illustrative. Sources are listed in [CREDITS.md](CREDITS.md).

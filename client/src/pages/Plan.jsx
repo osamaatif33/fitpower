@@ -2,14 +2,14 @@ import { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { api } from '../api.js';
 import { useAuth } from '../main.jsx';
+import Banner from '../Banner.jsx';
 export default function Plan() {
   const { user, setUser } = useAuth();
   const [res, setRes] = useState(null); const [err, setErr] = useState(''); const [busy, setBusy] = useState(false);
   const go = async () => { setErr(''); setBusy(true);
     try { const r = await api('/plan', { method: 'POST' }); setRes(r); setUser(await api('/me')); } catch (x) { setErr(x.message); } setBusy(false); };
   const plan = res?.plan;
-  return (<><h1>AI Training Plan</h1>
-    <p className="muted">Built from your profile data. This version uses rule-based logic (no external AI model is called); the server is structured so a model can replace it.</p>
+  return (<><Banner img="plan" title="AI Training Plan" sub="Built from your profile data. Rule-based logic: no external AI model is called." />
     <div className="row"><button className="btn" onClick={go} disabled={busy}>{busy ? 'Building...' : 'Generate my plan'}</button><Link className="btn ghost" to="/me">Edit my data</Link></div>
     {err && <p className="err">{err} {err.includes('incomplete') && <Link to="/me">Complete profile</Link>}</p>}
     {plan && <div style={{ marginTop: 20 }}>

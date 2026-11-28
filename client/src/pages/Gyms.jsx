@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
 import { api } from '../api.js';
+import Banner from '../Banner.jsx';
 const km = (a, b) => { const r = x => x * Math.PI / 180, dLat = r(b.lat - a.lat), dLng = r(b.lng - a.lng);
   const h = Math.sin(dLat / 2) ** 2 + Math.cos(r(a.lat)) * Math.cos(r(b.lat)) * Math.sin(dLng / 2) ** 2; return 12742 * Math.asin(Math.sqrt(h)); };
 const loadMaps = key => new Promise((ok, no) => {
@@ -23,7 +24,7 @@ export default function Gyms() {
       gyms.forEach(g => new google.maps.Marker({ position: { lat: g.lat, lng: g.lng }, map, title: g.name }));
     }).catch(e => setMapErr(e.message));
   }, [cfg, gyms, me]);
-  return (<><h1>Nearest gyms</h1>
+  return (<><Banner img="gyms" title="Nearest gyms" sub="Sample entries sorted by distance from you." />
     {cfg && (cfg.mapsApiKey ? (mapErr ? <p className="err">{mapErr}. Showing the list only.</p> : <div className="map" ref={el} />)
       : <div className="card" style={{ marginBottom: 14 }}><b>Map is off.</b> <span className="muted">No Google Maps API key is configured on the server (GOOGLE_MAPS_API_KEY), so the list is shown instead.</span></div>)}
     {note && <p className="muted">{note}</p>}
