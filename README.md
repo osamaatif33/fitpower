@@ -29,4 +29,7 @@ Exercises and foods are standard entries (food macros are approximate per 100 g)
 Photos on the landing page, feature cards and page banners are stock photos from Unsplash (Unsplash License, free to use) and are only illustrative. Sources are listed in [CREDITS.md](CREDITS.md).
 
 ## Live demo
+
+Open it here: https://fitpower.onrender.com (free tier: the first load after 15 minutes idle takes about 30 to 60 seconds).
+
 The repo includes a `render.yaml` for one-click deploy on Render's free tier. The demo runs on an in-memory MongoDB that reseeds on every start, so data resets when the service restarts or wakes from sleep.
