@@ -16,6 +16,6 @@ exports.User = model('User', new Schema({
   },
   plans: [{ createdAt: Date, source: String, plan: Schema.Types.Mixed }],
 }, opts));
-exports.Exercise = model('Exercise', new Schema({ name: String, muscle: String, equipment: String, level: String, steps: String }, opts));
+exports.Exercise = model('Exercise', new Schema({ name: String, muscle: String, equipment: String, level: String, steps: String, media: { type: { type: String }, src: String, credit: String } }, opts));
 exports.Food = model('Food', new Schema({ name: String, category: String, kcal: Number, protein: Number, carbs: Number, fat: Number, tags: [String] }, opts));
 exports.Gym = model('Gym', new Schema({ name: String, address: String, lat: Number, lng: Number, phone: String, sample: Boolean }, opts));

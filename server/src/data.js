@@ -1,7 +1,9 @@
 // Seed data. Exercises and foods are standard textbook entries; food macros are
 // approximate values per 100 g (typical nutrition-table figures).
 const ex = (name, muscle, equipment, level, steps) => ({ name, muscle, equipment, level, steps });
-exports.exercises = [
+const MEDIA = require('./media.json');
+const withMedia = list => list.map(e => ({ ...e, media: MEDIA[e.name] }));
+exports.exercises = withMedia([
   ex('Barbell Bench Press','chest','barbell','intermediate','Lie on a flat bench, grip slightly wider than shoulders, lower the bar to mid chest, press up until arms are straight.'),
   ex('Push-Up','chest','bodyweight','beginner','Hands under shoulders, body in a straight line, lower chest to the floor, push back up.'),
   ex('Incline Dumbbell Press','chest','dumbbell','intermediate','Set bench to 30 degrees, press dumbbells from chest level up and slightly together.'),
@@ -39,7 +41,7 @@ exports.exercises = [
   ex('Treadmill Intervals','cardio','machine','beginner','Alternate 1 minute fast running with 2 minutes easy walking for 20 minutes.'),
   ex('Rowing Machine','cardio','machine','beginner','Drive with the legs, then lean back and pull the handle to your ribs. Keep a steady pace for 15 minutes.'),
   ex('Jump Rope','cardio','bodyweight','beginner','Light bounces on the balls of the feet, wrists turn the rope, 30 seconds on and 30 off.'),
-];
+]);
 const f = (name, category, kcal, protein, carbs, fat, tags=[]) => ({ name, category, kcal, protein, carbs, fat, tags });
 exports.foods = [
   f('Chicken breast, cooked','protein',165,31,0,3.6),

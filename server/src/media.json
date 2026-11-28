@@ -1,0 +1,187 @@
+{
+ "Barbell Bench Press": {
+  "type": "video",
+  "src": "/media/videos/barbell-bench-press.mp4",
+  "credit": "Video: Goulart, CC BY-SA 4.0, via wger.de"
+ },
+ "Incline Dumbbell Press": {
+  "type": "video",
+  "src": "/media/videos/incline-dumbbell-press.mp4",
+  "credit": "Video: Goulart, CC BY-SA 4.0, via wger.de"
+ },
+ "Cable Fly": {
+  "type": "video",
+  "src": "/media/videos/cable-fly.mp4",
+  "credit": "Video: Goulart, CC BY-SA 4.0, via wger.de"
+ },
+ "Pull-Up": {
+  "type": "video",
+  "src": "/media/videos/pull-up.mp4",
+  "credit": "Video: Goulart, CC BY-SA 4.0, via wger.de"
+ },
+ "Barbell Row": {
+  "type": "video",
+  "src": "/media/videos/barbell-row.mp4",
+  "credit": "Video: Goulart, CC BY-SA 4.0, via wger.de"
+ },
+ "Lat Pulldown": {
+  "type": "video",
+  "src": "/media/videos/lat-pulldown.mp4",
+  "credit": "Video: Goulart, CC BY-SA 4.0, via wger.de"
+ },
+ "Seated Cable Row": {
+  "type": "video",
+  "src": "/media/videos/seated-cable-row.mp4",
+  "credit": "Video: Goulart, CC BY-SA 4.0, via wger.de"
+ },
+ "Deadlift": {
+  "type": "video",
+  "src": "/media/videos/deadlift.mp4",
+  "credit": "Video: Goulart, CC BY-SA 4.0, via wger.de"
+ },
+ "Overhead Press": {
+  "type": "video",
+  "src": "/media/videos/overhead-press.mp4",
+  "credit": "Video: Goulart, CC BY-SA 4.0, via wger.de"
+ },
+ "Dumbbell Lateral Raise": {
+  "type": "video",
+  "src": "/media/videos/dumbbell-lateral-raise.mp4",
+  "credit": "Video: Goulart, CC BY-SA 4.0, via wger.de"
+ },
+ "Face Pull": {
+  "type": "video",
+  "src": "/media/videos/face-pull.mp4",
+  "credit": "Video: Goulart, CC BY-SA 4.0, via wger.de"
+ },
+ "Barbell Curl": {
+  "type": "video",
+  "src": "/media/videos/barbell-curl.mp4",
+  "credit": "Video: Goulart, CC BY-SA 4.0, via wger.de"
+ },
+ "Hammer Curl": {
+  "type": "video",
+  "src": "/media/videos/hammer-curl.mp4",
+  "credit": "Video: Goulart, CC BY-SA 4.0, via wger.de"
+ },
+ "Triceps Pushdown": {
+  "type": "video",
+  "src": "/media/videos/triceps-pushdown.mp4",
+  "credit": "Video: Goulart, CC BY-SA 4.0, via wger.de"
+ },
+ "Overhead Triceps Extension": {
+  "type": "video",
+  "src": "/media/videos/overhead-triceps-extension.mp4",
+  "credit": "Video: Goulart, CC BY-SA 4.0, via wger.de"
+ },
+ "Dips": {
+  "type": "video",
+  "src": "/media/videos/dips.mp4",
+  "credit": "Video: Goulart, CC BY-SA 4.0, via wger.de"
+ },
+ "Back Squat": {
+  "type": "video",
+  "src": "/media/videos/back-squat.mp4",
+  "credit": "Video: Goulart, CC BY-SA 4.0, via wger.de"
+ },
+ "Leg Press": {
+  "type": "video",
+  "src": "/media/videos/leg-press.mp4",
+  "credit": "Video: Goulart, CC BY-SA 4.0, via wger.de"
+ },
+ "Walking Lunge": {
+  "type": "video",
+  "src": "/media/videos/walking-lunge.mp4",
+  "credit": "Video: Goulart, CC BY-SA 4.0, via wger.de"
+ },
+ "Romanian Deadlift": {
+  "type": "video",
+  "src": "/media/videos/romanian-deadlift.mp4",
+  "credit": "Video: Goulart, CC BY-SA 4.0, via wger.de"
+ },
+ "Lying Leg Curl": {
+  "type": "video",
+  "src": "/media/videos/lying-leg-curl.mp4",
+  "credit": "Video: Goulart, CC BY-SA 4.0, via wger.de"
+ },
+ "Hip Thrust": {
+  "type": "video",
+  "src": "/media/videos/hip-thrust.mp4",
+  "credit": "Video: Goulart, CC BY-SA 4.0, via wger.de"
+ },
+ "Standing Calf Raise": {
+  "type": "video",
+  "src": "/media/videos/standing-calf-raise.mp4",
+  "credit": "Video: Goulart, CC BY-SA 4.0, via wger.de"
+ },
+ "Seated Calf Raise": {
+  "type": "video",
+  "src": "/media/videos/seated-calf-raise.mp4",
+  "credit": "Video: Goulart, CC BY-SA 4.0, via wger.de"
+ },
+ "Push-Up": {
+  "type": "animation",
+  "src": "/media/anim/push-up.gif",
+  "credit": "Images: free-exercise-db (public domain)"
+ },
+ "Arnold Press": {
+  "type": "animation",
+  "src": "/media/anim/arnold-press.gif",
+  "credit": "Images: free-exercise-db (public domain)"
+ },
+ "Incline Dumbbell Curl": {
+  "type": "animation",
+  "src": "/media/anim/incline-dumbbell-curl.gif",
+  "credit": "Images: free-exercise-db (public domain)"
+ },
+ "Close-Grip Bench Press": {
+  "type": "animation",
+  "src": "/media/anim/close-grip-bench-press.gif",
+  "credit": "Images: free-exercise-db (public domain)"
+ },
+ "Leg Extension": {
+  "type": "animation",
+  "src": "/media/anim/leg-extension.gif",
+  "credit": "Images: free-exercise-db (public domain)"
+ },
+ "Glute Bridge": {
+  "type": "animation",
+  "src": "/media/anim/glute-bridge.gif",
+  "credit": "Images: free-exercise-db (public domain)"
+ },
+ "Plank": {
+  "type": "animation",
+  "src": "/media/anim/plank.gif",
+  "credit": "Images: free-exercise-db (public domain)"
+ },
+ "Hanging Leg Raise": {
+  "type": "animation",
+  "src": "/media/anim/hanging-leg-raise.gif",
+  "credit": "Images: free-exercise-db (public domain)"
+ },
+ "Cable Crunch": {
+  "type": "animation",
+  "src": "/media/anim/cable-crunch.gif",
+  "credit": "Images: free-exercise-db (public domain)"
+ },
+ "Russian Twist": {
+  "type": "animation",
+  "src": "/media/anim/russian-twist.gif",
+  "credit": "Images: free-exercise-db (public domain)"
+ },
+ "Treadmill Intervals": {
+  "type": "animation",
+  "src": "/media/anim/treadmill-intervals.gif",
+  "credit": "Images: free-exercise-db (public domain)"
+ },
+ "Rowing Machine": {
+  "type": "animation",
+  "src": "/media/anim/rowing-machine.gif",
+  "credit": "Images: free-exercise-db (public domain)"
+ },
+ "Jump Rope": {
+  "type": "animation",
+  "src": "/media/anim/jump-rope.gif",
+  "credit": "Images: free-exercise-db (public domain)"
+ }
+}
